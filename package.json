@@ -1,0 +1,24 @@
+{
+  "name": "donut-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DonutSMP ban checker local web UI",
+  "scripts": {
+    "start": "node donut-web.js",
+    "build": "pkg donut-web.js --targets node20-win-x64 --output dist/donut-checker.exe"
+  },
+  "dependencies": {
+    "minecraft-protocol": "^1.47.0"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^5.15.0"
+  },
+  "pkg": {
+    "assets": [
+      "node_modules/minecraft-data/data/pc/**/*.json",
+      "node_modules/minecraft-data/data/pc/common/**/*.json",
+      "node_modules/minecraft-protocol/**/*.json",
+      "node_modules/protodef/**/*.json"
+    ]
+  }
+}
