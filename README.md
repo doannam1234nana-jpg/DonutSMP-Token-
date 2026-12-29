@@ -15,28 +15,16 @@ Tool local (Node.js) kiểm tra token Minecraft còn sống hay bị ban trên D
 - Nếu chạy source: **Node.js 18+** (khuyến nghị 20+).
 - Kết nối Internet tới `api.minecraftservices.com` và `donutsmp.net:25565`.
 
-## Cách 1 — Chạy bằng file `.exe` (không cần cài gì)
+## Cách 1 — Giải nén bản portable (không cần cài gì)
 
-1. Tải `donut-checker.exe` ở mục **Releases**.
-2. Double-click để chạy. Cửa sổ đen hiện:
-   ```
-   ✅ Server sẵn sàng: http://127.0.0.1:8899
-   ```
-3. Mở trình duyệt: **http://127.0.0.1:8899**
-4. Dán token Minecraft vào ô **Danh sách token** (hoặc upload file `.txt`) → bấm **▶ Bắt đầu**.
-5. Xem log realtime; acc xong hiện trong bảng **Acc UNBANNED** — **click vào tên acc để copy token**.
-6. Các file kết quả nằm cùng thư mục với `donut-checker.exe`:
-   - `donut_unbanned.txt` — acc không ban
-   - `donut_need_rename.txt` — acc cần đổi tên
-   - `donut_banned.txt` — acc bị ban
-   - `donut_errors.txt` — lỗi khác
-   - `donut_stats.txt` — stats các acc đã lấy được
+1. Tải `donut-portable.zip` ở mục **Releases**.
+2. Giải nén ra chỗ bất kỳ (Desktop, Documents...).
+3. Double-click **`Chay.bat`**.
+4. Cửa sổ đen hiện `✅ Server sẵn sàng: http://127.0.0.1:8899`.
+5. Mở trình duyệt: http://127.0.0.1:8899
+6. Dán token vào ô → bấm **▶ Bắt đầu**.
 
-> **Windows Defender / antivirus có thể báo nhầm** vì file `.exe` đóng gói cả runtime Node. Có thể:
-> - Bấm *More info → Run anyway*.
-> - Hoặc thêm exclusion cho file exe.
-> - Hoặc tự build lại từ source (mục "Build từ source") để chắc chắn.
-
+> File kết quả (`donut_unbanned.txt`, `donut_banned.txt`, ...) sẽ được tạo **cạnh `Chay.bat`**.
 ## Cách 2 — Chạy bằng source (cần Node.js)
 
 ```bash
