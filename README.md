@@ -19,7 +19,7 @@ Tool local (Node.js) kiểm tra token Minecraft còn sống hay bị ban trên D
 
 1. Tải `donut-portable.zip` ở mục **Releases**.
 2. Giải nén ra chỗ bất kỳ (Desktop, Documents...).
-3. Double-click **`Chay.bat`**.
+3. Double-click **`Run.bat`**.
 4. Cửa sổ đen hiện `✅ Server sẵn sàng: http://127.0.0.1:8899`.
 5. Mở trình duyệt: http://127.0.0.1:8899
 6. Dán token vào ô → bấm **▶ Bắt đầu**.
