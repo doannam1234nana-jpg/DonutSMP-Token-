@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+token.txt
+cookies.txt
+donut_unbanned.txt
+donut_need_rename.txt
+donut_banned.txt
+donut_errors.txt
+donut_stats.txt
+Minecraft_Tokens_*.txt
